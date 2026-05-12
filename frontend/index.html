@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Control ESP32</title>
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <h1>Control ESP32</h1>
+      <p class="subtitle">Control de 3 LEDs y lectura del sensor HC-SR04.</p>
+
+      <div class="sensor-box">
+        <span>Distancia actual</span>
+        <strong id="distanceValue">Cargando...</strong>
+      </div>
+
+      <div class="led-grid">
+        <div class="led-card">
+          <h2>LED 1</h2>
+          <button id="btnLed1" class="btn">Cargando...</button>
+        </div>
+
+        <div class="led-card">
+          <h2>LED 2</h2>
+          <button id="btnLed2" class="btn">Cargando...</button>
+        </div>
+
+        <div class="led-card">
+          <h2>LED 3</h2>
+          <button id="btnLed3" class="btn">Cargando...</button>
+        </div>
+      </div>
+
+      <p id="message" class="message"></p>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
