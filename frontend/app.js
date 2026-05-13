@@ -1,4 +1,4 @@
-const API_URL = 'http://localhost:3000';
+const API_URL = 'https://drive-watch-pruebas-iniciales.onrender.com';
 
 const btnLed1 = document.getElementById('btnLed1');
 const btnLed2 = document.getElementById('btnLed2');
